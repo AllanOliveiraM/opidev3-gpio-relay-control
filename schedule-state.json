@@ -1,0 +1,10 @@
+{
+  "relayA": {
+    "onTime": "18:00",
+    "offTime": "23:00"
+  },
+  "relayB": {
+    "onTime": "18:00",
+    "offTime": "00:00"
+  }
+}
